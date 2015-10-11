@@ -7,6 +7,7 @@ This is an open source project licensed under the GNU General Public License. Yo
 All software is provided without any warranty, without even the implied warranty of merchantability or fitness for a particular purpose
 
 ## Index
+* [Setting up the toolchain](https://github.com/EttoreBrtl/STNucleoLib/wiki/Setting-up-the-toolchain)
 
 ## Contribution
 Since the software is licensed under GPL, you're free to copy, modify and distribute any part of the software. If you would like to contribute, feel free to fork the repository and open a pull request to merge your changes.
