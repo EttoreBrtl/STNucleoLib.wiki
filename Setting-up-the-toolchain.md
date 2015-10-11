@@ -54,3 +54,15 @@ You can test if OpenOCD can connect to the STNucleo board by connecting the boar
 `$ /opt/gnuarmeclipse/openocd/<your_version>/bin/openocd -f board/<your_board>.cfg`
 
 If you get information about the device: congratulations! You just completed you toolchain configuration!
+
+## Serial Terminal
+STNucleoLib uses the STNucleo UART peripheral to send debug messages to the PC via the USB. Therefore you'll need a serial terminal tool to be able to connect to your STNucleo board and receive its messages. I'm personally using putty, a very simple but complete terminal emulator that supports a wide variety of protocols.
+
+The default UART parameters used in STNucleoLib are:
+* Baud rate: 115200
+* Word length: 8
+* Stop bit: 1
+* Parity: None
+* HW flow control: None
+
+On my system, the device associated to the STNucleo board UART interface is /dev/ttyACM0. Check that your user has sufficient privileges to access the device, or simply run putty as root if you don't want to bother too much...
